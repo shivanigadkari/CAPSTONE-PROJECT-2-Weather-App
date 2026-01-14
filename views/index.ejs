@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Nature Weather App 🌿</title>
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body class="<%= backgroundClass %>">
+  <div class="container">
+    <h1>Weather Checker 🌤️</h1>
+    <form action="/weather" method="get">
+      <input type="text" name="city" placeholder="Enter city name" required>
+      <button type="submit">Check Weather</button>
+    </form>
+
+    <% if(weather){ %>
+      <div class="weather-card">
+        <img src="<%= icon %>" alt="Weather Icon">
+        <p><%= weather %></p>
+      </div>
+    <% } %>
+
+    <% if(error){ %>
+      <p class="error"><%= error %></p>
+    <% } %>
+  </div>
+</body>
+</html>
