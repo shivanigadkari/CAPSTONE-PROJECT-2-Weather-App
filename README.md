@@ -37,5 +37,21 @@ The goal is to showcase practical skills in server-side programming, API integra
    ```bash
    git clone https://github.com/your-username/weather-app.git
    cd weather-app
----
+
+2. Install dependencies:
+   npm install
+
+3. Add your own API key
+ const apiKey = "YOUR_API_KEY";
+
+4. Run the server:
+   node server.js
+
+5. Open the app in your browser:
+   http://localhost:3000
+   
+
+
+ 
+
 
