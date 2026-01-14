@@ -39,4 +39,3 @@ The goal is to showcase practical skills in server-side programming, API integra
    cd weather-app
 ---
 
-## 📂 Project Structure
